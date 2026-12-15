@@ -95,7 +95,7 @@ The reusable big-topic vocabularies / taxonomies are referenced (not redefined) 
 3. **Reusable subset is referenced, not redefined.** Per shared decision D-06, the natively-reusable big topic vocabularies are *references* to the EO shared primitives — never copies. Violations (i.e. redefined vocabularies that mirror EO primitives) are non-conformant.
 4. **Concept-graph edge-kind inventory per Axiom 3.** Every sector concept graph declares its edge-kind inventory with cardinality rules. Concept graphs with no edge-kind discipline are non-conformant.
 5. **Vocabulary governance per Axiom 2.** Every vocabulary declares its lifecycle policy (proposed → candidate → active → legacy → deprecated → retired), owner, deprecation path.
-6. **Methodical + incremental.** Per the 2026-08-27 directive. Each phase lands in a single PR with full scorecard + verification; no big-bang rollouts.
+6. **Methodical + incremental.** Per the 2026-08-27 directive. Each phase lands as a coordinated ESA/EO delivery unit, normally one PR per repository, with full scorecard + verification; no big-bang rollouts.
 7. **No content outside the telecom sector.** This CR ships telecom content only. Cloud-service-provider and other sectors are deferred to CR-EO-03+.
 8. **Land-as-authored.** This CR doc ships verbatim into `change-requests/CR-ESA-02.md`. Sector content lands in paired ESA/EO sector folders; both follow the shared decision register and paired phase-gate review before any Phase 2.x PR is opened.
 
@@ -189,8 +189,6 @@ The following numbered decisions replace the informal and undefined numbered-pic
 
 ## Definition of Done for this proposal PR
 
-## Definition of Done for this proposal PR
-
 This proposal PR ships ONLY:
 
 1. Repository state — `technehub-labs/dea-semantic-architecture` at Phase 1 merged state (currently `4ffff6a`).
@@ -211,8 +209,6 @@ This proposal PR ships ONLY:
 ## Decision status
 
 Decision status and approval gates are maintained in the shared decision register above. No open decision is silently treated as selected.
-
-## References
 
 ## References
 
