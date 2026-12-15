@@ -90,7 +90,7 @@ The non-overlap table prevents future phases from duplicating or contradicting E
 
 ## Phase plan
 
-Each phase is one future PR. The user picks the first phase after this proposal merges; later phases may shift but the boundaries hold.
+The following is the original proposal phase plan. Delivery status is recorded separately below; the plan remains a scope reference and does not imply that completed phases are still pending.
 
 | Phase | Scope | First deliverable |
 |---|---|---|
@@ -101,7 +101,18 @@ Each phase is one future PR. The user picks the first phase after this proposal 
 | **5** | ESA Maturity Assessment prototype | Lands in `Assessment-Models/dea-catalog-assessment-tools` (cross-repo PR) |
 | **6** | Additional sectors (banking, healthcare, gov — queued from Pick 7) | `sectors/banking/`, `sectors/healthcare/`, `sectors/government/` |
 
-**Recommended first phase:** Phase 1 (Grounding docs). Without the grounding, sector content (Phase 2–6) would lack the foundational tenets it cites.
+### Delivery status (15 December 2026)
+
+| Phase | Status | Evidence / boundary |
+|---|---|---|
+| Phase 1 — grounding docs and axioms | **Merged** | PR #1; CHARTER, TENETS and three ECF-derived axiom records are present. |
+| Phase 2 — telecom operator sector | **Proposed, not implemented** | Governed by paired CR-ESA-02 / CR-EO-02; phase picks are required before implementation. |
+| Phase 3 — cloud service provider sector | **Planned** | Future paired ESA / EO change requests. |
+| Phase 4 — pattern library, specialized-asset playbook and governance | **Delivered** | PRs #4, #5 and #6; see the current README, pattern index and changelog. |
+| Phase 5 — ESA Maturity Assessment | **Planned** | Separate cross-repository work in Assessment-Models. |
+| Phase 6 — additional sectors | **Planned** | Each sector requires its own governed paired scope. |
+
+**Original recommendation at proposal time:** Phase 1 (Grounding docs) was recommended first because sector content required foundational tenets. Phase 1 is now merged; the current sector proposal is CR-ESA-02 and requires explicit phase picks.
 
 ## Definition of Done for this proposal PR
 

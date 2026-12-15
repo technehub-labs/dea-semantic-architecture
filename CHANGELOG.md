@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### Documentation consistency
+- Aligned Phase 4 status across the pattern index, umbrella CR and changelog with the merged PR #4–#6 deliverables.
+- Clarified CR-ESA-02 Phase 2.1 as the sector declaration only; later semantic-layer, lifecycle and registry artifacts remain in their assigned phases.
+- Aligned the sector index with the CR-ESA-02 incremental directory structure and corrected the cross-repository CR-EO-02 reference.
+
 ### CR-ESA-01 Phase 4 — Pattern library, specialized-asset playbook and governance
 
 #### Added
@@ -51,6 +56,5 @@
 
 - Phase 2: First sector pair (telecom operator — paired with CR-EO-02).
 - Phase 3: Cloud service provider sector (paired with CR-EO-03).
-- Phase 4: Five initial pattern bodies and index, the specialized-asset playbook and full GOVERNANCE.md guide are delivered.
 - Phase 5: ESA Maturity Assessment (cross-repo PR on `Assessment-Models/dea-catalog-assessment-tools`).
 - Phase 6: Additional sectors (banking, healthcare, government).

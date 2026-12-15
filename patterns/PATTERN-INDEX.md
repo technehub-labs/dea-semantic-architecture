@@ -1,6 +1,6 @@
 # Patterns — Index
 
-**Status:** Five initial architectural guidance patterns are published for review under CR-ESA-01 Phase 4. They operationalise the Phase 1 grounding; they are not yet a separately approved normative standard.
+**Status:** Five initial architectural guidance patterns were delivered under CR-ESA-01 Phase 4 (PR #4). They operationalise the Phase 1 grounding and remain initial guidance subject to sector review; they are not a separately approved normative standard.
 
 ## How to use this library
 
@@ -42,4 +42,4 @@ A pattern may reference more than one tenet because semantic architecture concer
 
 These are initial guidance versions. They should be reviewed against sector application, cross-pillar consistency with EO, and practical use in the Concepts Model and catalogues. Material changes are made through repository change control; pattern changes must preserve traceability to the tenets, axioms and affected consumers.
 
-The remaining CR-ESA-01 Phase 4 work includes the full [specialized-asset playbook](../BUILD-A-SPECIALIZED-ASSET.md) and [governance guide](../GOVERNANCE.md).
+CR-ESA-01 Phase 4 documentation delivery is complete: the five-pattern library (PR #4), [specialized-asset playbook](../BUILD-A-SPECIALIZED-ASSET.md) (PR #5) and [governance guide](../GOVERNANCE.md) (PR #6) are published. Pattern review, sector validation and any future normative promotion remain separate governance decisions.
