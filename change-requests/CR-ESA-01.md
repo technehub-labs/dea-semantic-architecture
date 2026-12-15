@@ -112,7 +112,7 @@ The following is the original proposal phase plan. Delivery status is recorded s
 | Phase 5 — ESA Maturity Assessment | **Planned** | Separate cross-repository work in Assessment-Models. |
 | Phase 6 — additional sectors | **Planned** | Each sector requires its own governed paired scope. |
 
-**Recommended first phase:** Phase 1 (Grounding docs). Without the grounding, sector content (Phase 2–6) would lack the foundational tenets it cites.
+**Original recommendation at proposal time:** Phase 1 (Grounding docs) was recommended first because sector content required foundational tenets. Phase 1 is now merged; the current sector proposal is CR-ESA-02 and requires explicit phase picks.
 
 ## Definition of Done for this proposal PR
 
