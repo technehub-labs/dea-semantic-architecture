@@ -171,7 +171,7 @@ The repository separates discipline grounding, reusable architectural guidance, 
 | [CHARTER.md](./CHARTER.md) | Canonical definition, scope, non-scope, OpenDEA position, authority boundaries, reversibility and naming principles. | Phase 1 grounding complete. |
 | [TENETS.md](./TENETS.md) | The three foundational ESA tenets and their ECF derivations. | Phase 1 grounding complete. |
 | [axioms/](./axioms/) | Individual axiom records with derivation, operational rule, anti-patterns and cross-references. | Three foundational axioms present. |
-| [patterns/](./patterns/) | Reusable semantic architecture patterns: semantic layers, vocabulary governance, concept-graph topology, interoperability and knowledge-graph architecture. | Index present; pattern bodies remain planned. |
+| [patterns/](./patterns/) | Reusable semantic architecture patterns: semantic layers, vocabulary governance, concept-graph topology, interoperability and knowledge-graph architecture. | Five initial guidance patterns and a complete index are published for review; they are not yet a separately approved normative standard. |
 | [sectors/](./sectors/) | Sector-, industry- and sub-sector-specific semantic architecture assets. | Sector index and planned scope present; sector assets are not yet populated. |
 | [BUILD-A-SPECIALIZED-ASSET.md](./BUILD-A-SPECIALIZED-ASSET.md) | Playbook for creating a sector or industry ESA asset. | Outline; full playbook is planned. |
 | [GOVERNANCE.md](./GOVERNANCE.md) | Contribution, change-request, versioning and asset lifecycle rules. | Outline; full governance content is planned. |
@@ -191,9 +191,11 @@ The README distinguishes completed grounding from proposed or not-yet-authored c
 | CR-ESA-02 telecom proposal | Proposal merged | The two-axis business-area / technology-area design and technology reusability split are specified; this does not mean the sector content is implemented. |
 | Telecom sector implementation | Pending phase picks | Sector README, tenet extensions and semantic-layer artifacts are governed by CR-ESA-02's incremental phases and paired EO work. |
 | Cloud service provider sector | Planned | Future paired ESA / EO work. |
-| Pattern library | Planned | Pattern index exists; substantive pattern bodies remain outstanding. |
+| Pattern library | Initial guidance delivered | Five pattern bodies and the index are present. They are reusable architectural guidance, not ArchitecturePattern catalogue records or a claim of final normative approval. |
 | Specialized-asset playbook and full governance | Planned | Current documents are outlines. |
 | Registry publication | Not claimed | The local manifest declares candidate status; it is not, by itself, proof of registry admission or publication. |
+
+The five initial patterns are indexed in [patterns/PATTERN-INDEX.md](./patterns/PATTERN-INDEX.md). They establish reusable guidance for semantic-layer selection, vocabulary lifecycle, relationship topology, crosswalks and graph federation. They remain subject to review and sector validation. They are not ArchitecturePattern records in [dea-catalog-patterns](https://github.com/technehub-labs/dea-catalog-patterns); that catalogue has a separate entity and evidence-admission contract.
 
 The governing detail and exact phase boundaries are in [CR-ESA-01](./change-requests/CR-ESA-01.md), [CR-ESA-02](./change-requests/CR-ESA-02.md), and the [change-request index](./change-requests/README.md). The [changelog](./CHANGELOG.md) records delivered and pending work.
 
