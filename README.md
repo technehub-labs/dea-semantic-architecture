@@ -55,7 +55,7 @@ It does **not** replace the root architecture, the concepts model, the metamodel
 
 ### 2.1 Federation view
 
-\`\`\`mermaid
+```mermaid
 flowchart TB
     O["OpenDEAM · dea-architecture-framework<br/>Root enterprise architecture authority"]
     ECF["ECF · dea-metaframework<br/>Enterprise axiom · Domain × Stage · 7×7 context"]
@@ -79,7 +79,7 @@ flowchart TB
     ESA -. "asset manifest / registration when admitted" .-> AR
     EO -. "asset manifest / registration when admitted" .-> AR
     CAT -. "registered assets where applicable" .-> AR
-\`\`\`
+```
 
 The diagram expresses responsibilities and dependencies, not a single linear production pipeline. ESA and EO are complementary disciplines with a deliberate cross-reference relationship; the Concepts Model remains the owner of concrete concept entries.
 
@@ -113,7 +113,7 @@ This separation prevents a semantic architecture pattern from silently becoming 
 
 ESA treats semantic assets as a connected architecture. The following is a conceptual view of the layers described by the ESA grounding. It is not a mandatory implementation sequence: a particular asset declares the layers it needs and the contracts between them.
 
-\`\`\`mermaid
+```mermaid
 flowchart TB
     T["Terms and lexical forms<br/>Words, labels, identifiers and aliases"]
     V["Vocabulary<br/>Defined terms and preferred labels"]
@@ -129,7 +129,7 @@ flowchart TB
     GOV -. governs .-> TH
     GOV -. governs .-> ON
     GOV -. governs .-> KG
-\`\`\`
+```
 
 The layers are related but not interchangeable:
 
@@ -205,7 +205,7 @@ Use this repository when designing or reviewing the semantic architecture of an 
 
 ### 5.1 A practical application path
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A["Define the enterprise / sector scope"] --> B["Identify the semantic concern<br/>vocabulary · taxonomy · concept graph · ontology · KG"]
     B --> C["Apply ESA Charter, Tenets and Axioms"]
@@ -215,7 +215,7 @@ flowchart TD
     F --> G["Formalise applicable enterprise constructs<br/>against the OpenDEA Metamodel"]
     G --> H["Instantiate governed content in<br/>the appropriate catalog or sector asset"]
     H --> I["Record change, provenance, mappings<br/>and registry status as applicable"]
-\`\`\`
+```
 
 1. **Bound the scope.** Identify the enterprise, sector, business area or technology area being modelled and the intended consumers.
 2. **Classify the semantic concern.** Establish whether the work concerns terms, vocabulary, classification, associative relationships, formal ontology, graph architecture or interoperability.
