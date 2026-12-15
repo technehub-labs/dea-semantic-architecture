@@ -1,6 +1,6 @@
 # CR-ESA-02 — Telecom-Operator Enterprise Semantic Architecture (Phase 2)
 
-> **Paired with [CR-EO-02](./CR-EO-02.md)** — telecom-operator sector content lands in lock-step across both pillars. The two CRs share Phase boundaries and a single phase-pick menu; review both before proceeding.
+> **Paired with [CR-EO-02](https://github.com/technehub-labs/dea-ontology/blob/main/change-requests/CR-EO-02.md)** — telecom-operator sector content lands in lock-step across both pillars. The two CRs share Phase boundaries and a single phase-pick menu; review both before proceeding.
 
 ## Status
 
@@ -63,7 +63,7 @@ The reusable big-topic vocabularies / taxonomies are referenced (not redefined) 
 
 ### In scope
 
-- **Phase 2.1 — `sectors/telecom-operator/` directory tree.** Per the `SECTOR-INDEX.md` convention, the directory contains `README.md`, `vocab/`, `taxonomy/`, `thesaurus/`, `kg/`, `tenets/`, `registry-entry.yaml`. Content, not scaffolding.
+- **Phase 2.1 — sector declaration.** Deliver `sectors/telecom-operator/README.md` and `tenets/01-sector-declaration.md` only. These establish the area + reusability framework and visible evolution path; semantic-layer directories and their content are introduced in their respective Phase 2.3 sub-phases, vocabulary lifecycle governance in Phase 2.5, and the registry entry in Phase 2.6. Phase 2.1 must not imply that later-phase assets already exist.
 - **Phase 2.2 — `tenets/` content.** Sector-specific tenet extensions to all three base ESA tenets, mirroring the area + reusability classification scheme of CR-EO-02. Each tenet extension cites the same ECF cells as CR-EO-02's parallel extensions (cross-pillar coherence).
 - **Phase 2.3 — semantic-layer content.** Per-axis:
   - `vocab/business/` — business-area vocabularies (Product, Service, Customer, Order, Bill, Regulatory Obligation, …).
@@ -85,8 +85,7 @@ The reusable big-topic vocabularies / taxonomies are referenced (not redefined) 
 - EO-side formal axioms for the same sector → CR-EO-02 (paired).
 - Cloud service provider sector → CR-EO-03 / CR-ESA-03 (next pair).
 - `dea-catalog-ontologies` promotion (fintech + healthcare) → CR-EO-04 / CR-ESA-04 (Phase 4).
-- Pattern library (semantic layer architectures, vocabulary governance patterns, concept-graph topology patterns) → EO-01 / ESA-01 Phase 4.
-- `BUILD-A-SPECIALIZED-ASSET.md` full prose → ESA-01 Phase 4.
+- The common ESA pattern library, specialized-asset playbook and governance guide were delivered under CR-ESA-01 Phase 4 (PRs #4–#6); they are shared grounding for this sector work, not deliverables of CR-ESA-02.
 - ESA Maturity Assessment → CR-ESA-05 (Phase 6).
 - Additional sectors (banking, healthcare, government) → Phase 7.
 
@@ -202,7 +201,7 @@ This proposal PR ships ONLY:
 ## References
 
 - [CR-ESA-01 — Enterprise Semantic Architecture umbrella](https://github.com/technehub-labs/dea-semantic-architecture/blob/main/change-requests/CR-ESA-01.md) (MERGED Phase 1).
-- [CR-EO-02 — Telecom-Operator Enterprise Ontology (paired)](./CR-EO-02.md).
+- [CR-EO-02 — Telecom-Operator Enterprise Ontology (paired)](https://github.com/technehub-labs/dea-ontology/blob/main/change-requests/CR-EO-02.md).
 - ECF: [`technehub-labs/dea-metaframework`](https://github.com/technehub-labs/dea-metaframework).
 - Concepts Model: [`technehub-labs/dea-concepts-model`](https://github.com/technehub-labs/dea-concepts-model).
 - Metamodel: [`technehub-labs/dea-metamodel`](https://github.com/technehub-labs/dea-metamodel) (CR-8; 1.0.0).
