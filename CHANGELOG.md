@@ -2,6 +2,18 @@
 
 ## [Unreleased]
 
+### CR-ESA-01 Phase 4 — Initial pattern library
+
+#### Added
+- Five initial ESA architectural guidance patterns covering semantic-layer architecture, vocabulary lifecycle governance, concept-graph edge discipline, semantic interoperability/crosswalks, and federated knowledge-graph architecture.
+- A complete pattern index with usage guidance, common grounding, authority boundaries, and an explicit distinction between ESA guidance documents and ArchitecturePattern records in dea-catalog-patterns.
+- Each pattern includes intent, context, forces, structural rules or components, application procedure, worked example, consequences, anti-patterns, review questions and OpenDEA cross-references.
+
+#### Remaining
+- Full specialized-asset authoring playbook.
+- Full ESA governance guide.
+
+
 ### Phase 2 proposal (CR-ESA-02) — Telecom-Operator Enterprise Semantic Architecture
 
 #### Added
@@ -38,6 +50,6 @@
 
 - Phase 2: First sector pair (telecom operator — paired with CR-EO-02).
 - Phase 3: Cloud service provider sector (paired with CR-EO-03).
-- Phase 4: Pattern library + full BUILD-A-SPECIALIZED-ASSET.md + GOVERNANCE.md.
+- Phase 4: Five initial pattern bodies and index are now delivered; full BUILD-A-SPECIALIZED-ASSET.md and GOVERNANCE.md remain pending.
 - Phase 5: ESA Maturity Assessment (cross-repo PR on `Assessment-Models/dea-catalog-assessment-tools`).
 - Phase 6: Additional sectors (banking, healthcare, government).

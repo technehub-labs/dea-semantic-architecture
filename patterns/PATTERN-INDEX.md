@@ -1,17 +1,45 @@
 # Patterns — Index
 
-> **Status:** placeholder. Bodies land in Phase 4 of [CR-ESA-01](../change-requests/CR-ESA-01.md).
+**Status:** Five initial architectural guidance patterns are published for review under CR-ESA-01 Phase 4. They operationalise the Phase 1 grounding; they are not yet a separately approved normative standard.
 
-## Pattern families
+## How to use this library
 
-1. **Semantic layer architectures** — reference topologies for organising meaning into layers.
-2. **Vocabulary governance patterns** — versioning, deprecation, mapping, retirement.
-3. **Concept-graph topology patterns** — edge-kind discipline; broader/narrower, related, equivalent, mapped-from.
-4. **Semantic interoperability patterns** — how concepts are exchanged across organisational, sector, and ecosystem boundaries.
-5. **Knowledge-graph architecture patterns** — structural patterns for federated knowledge graphs.
+Start with the pattern whose architectural concern matches the design decision. Each pattern defines intent, context, forces, structure or rules, an application procedure, a worked example, consequences, anti-patterns, review questions and links to the relevant OpenDEA authorities.
 
-## Phase 4 deliverable targets
+Patterns are reusable guidance, not mandatory implementation blueprints. Apply only the elements justified by the scope and record deliberate deviations. A sector asset may specialise a pattern, but must preserve its underlying semantic distinctions or explain why a controlled extension is needed.
 
-- ≥ 5 pattern bodies (one per family).
-- Each pattern: intent, structure, example, anti-patterns, cross-references.
-- Pattern bodies conform to the OpenDEA pattern template (cf. `technehub-labs/dea-catalog-patterns`).
+## Pattern families and published guidance
+
+| Family | Pattern | Architectural concern |
+|---|---|---|
+| Semantic layer architectures | [Pattern 01 — Semantic-layer architecture](./PATTERN-01-semantic-layer-architecture.md) | Distinguishes terms, vocabularies, taxonomies, thesauri, ontologies and knowledge graphs; declares interfaces and governance. |
+| Vocabulary governance | [Pattern 02 — Vocabulary lifecycle governance](./PATTERN-02-vocabulary-lifecycle-governance.md) | Defines ownership, identifiers, versions, lifecycle transitions, compatibility and deprecation paths. |
+| Concept-graph topology | [Pattern 03 — Concept-graph edge discipline](./PATTERN-03-concept-graph-edge-discipline.md) | Declares relationship kinds, direction, symmetry, cardinality and hierarchy constraints. |
+| Semantic interoperability | [Pattern 04 — Semantic interoperability and crosswalks](./PATTERN-04-semantic-interoperability-crosswalk.md) | Governs mappings across independent semantic authorities without assuming equivalence from labels. |
+| Knowledge-graph architecture | [Pattern 05 — Federated knowledge-graph architecture](./PATTERN-05-federated-knowledge-graph-architecture.md) | Defines domain authority, semantic contracts, identity, provenance, access and federation behaviour. |
+
+## Common grounding
+
+All five patterns are grounded in the three ESA tenets and their axiom records:
+
+1. **Semantic-layer discipline** — semantic artefacts have distinct architectural roles.
+2. **Vocabulary governance** — shared meaning evolves through explicit ownership and lifecycle.
+3. **Concept-graph topology** — relationships are typed and governed, not reduced to generic links.
+
+A pattern may reference more than one tenet because semantic architecture concerns overlap. Cross-references identify the primary grounding for each pattern.
+
+## Authority boundaries
+
+- ESA owns the architectural patterns and the organisation/governance of semantic assets.
+- The [Concepts Model](https://github.com/technehub-labs/dea-concepts-model) owns concept entries and conceptual relationships.
+- [Enterprise Ontology](https://github.com/technehub-labs/dea-ontology) owns formal ontological commitments, including OWL/RDF classes, properties and axioms.
+- The [Metamodel](https://github.com/technehub-labs/dea-metamodel) owns canonical enterprise entity and relationship contracts.
+- The owning dea-catalog-* repository holds governed instances of its allocated catalogue entity types.
+
+**Important distinction:** these documents are ESA architectural guidance patterns. They are not ArchitecturePattern catalogue records and do not replace the entity admission, evidence and provenance requirements of [dea-catalog-patterns](https://github.com/technehub-labs/dea-catalog-patterns). If a particular reusable pattern is to be represented as a governed catalogue entity, that record belongs in the catalogue and must conform to its own metamodel allocation and record standard.
+
+## Status and evolution
+
+These are initial guidance versions. They should be reviewed against sector application, cross-pillar consistency with EO, and practical use in the Concepts Model and catalogues. Material changes are made through repository change control; pattern changes must preserve traceability to the tenets, axioms and affected consumers.
+
+The remaining CR-ESA-01 Phase 4 work includes the full [specialized-asset playbook](../BUILD-A-SPECIALIZED-ASSET.md) and [governance guide](../GOVERNANCE.md).
