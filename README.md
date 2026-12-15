@@ -173,7 +173,7 @@ The repository separates discipline grounding, reusable architectural guidance, 
 | [axioms/](./axioms/) | Individual axiom records with derivation, operational rule, anti-patterns and cross-references. | Three foundational axioms present. |
 | [patterns/](./patterns/) | Reusable semantic architecture patterns: semantic layers, vocabulary governance, concept-graph topology, interoperability and knowledge-graph architecture. | Five initial guidance patterns and a complete index are published for review; they are not yet a separately approved normative standard. |
 | [sectors/](./sectors/) | Sector-, industry- and sub-sector-specific semantic architecture assets. | Sector index and planned scope present; sector assets are not yet populated. |
-| [BUILD-A-SPECIALIZED-ASSET.md](./BUILD-A-SPECIALIZED-ASSET.md) | Playbook for creating a sector or industry ESA asset. | Outline; full playbook is planned. |
+| [BUILD-A-SPECIALIZED-ASSET.md](./BUILD-A-SPECIALIZED-ASSET.md) | End-to-end playbook for deriving, authoring, reviewing and maintaining a specialized sector or industry ESA asset. | Full Phase 4 authoring playbook delivered; sector implementations remain governed by their own change requests. |
 | [GOVERNANCE.md](./GOVERNANCE.md) | Contribution, change-request, versioning and asset lifecycle rules. | Outline; full governance content is planned. |
 | [change-requests/](./change-requests/) | The controlled evolution record for ESA. | Umbrella CR and telecom-sector proposal present. |
 | [registry-manifest.yaml](./registry-manifest.yaml) | Machine-readable declaration of repository identity, contract and dependencies. | Candidate manifest; registry publication is a separate step. |
@@ -192,7 +192,7 @@ The README distinguishes completed grounding from proposed or not-yet-authored c
 | Telecom sector implementation | Pending phase picks | Sector README, tenet extensions and semantic-layer artifacts are governed by CR-ESA-02's incremental phases and paired EO work. |
 | Cloud service provider sector | Planned | Future paired ESA / EO work. |
 | Pattern library | Initial guidance delivered | Five pattern bodies and the index are present. They are reusable architectural guidance, not ArchitecturePattern catalogue records or a claim of final normative approval. |
-| Specialized-asset playbook and full governance | Planned | Current documents are outlines. |
+| Specialized-asset playbook | Delivered | Full authoring sequence, decision gates, package guidance, evidence requirements, review criteria, registry considerations and lifecycle maintenance are documented. |\n| Full governance guide | Planned | The governance document remains an outline and is the remaining Phase 4 documentation deliverable. |
 | Registry publication | Not claimed | The local manifest declares candidate status; it is not, by itself, proof of registry admission or publication. |
 
 The five initial patterns are indexed in [patterns/PATTERN-INDEX.md](./patterns/PATTERN-INDEX.md). They establish reusable guidance for semantic-layer selection, vocabulary lifecycle, relationship topology, crosswalks and graph federation. They remain subject to review and sector validation. They are not ArchitecturePattern records in [dea-catalog-patterns](https://github.com/technehub-labs/dea-catalog-patterns); that catalogue has a separate entity and evidence-admission contract.
@@ -283,7 +283,7 @@ The repository evolves through numbered change requests:
 5. Deliver visible artifacts and update the relevant index and changelog.
 6. Validate the repository checks and preserve the evidence of the change.
 
-Start with [change-requests/README.md](./change-requests/README.md) and [CR-ESA-01.md](./change-requests/CR-ESA-01.md). The specialized-asset playbook and full governance guide are still being developed; the current outlines should not be mistaken for completed procedures.
+Start with [change-requests/README.md](./change-requests/README.md) and [CR-ESA-01.md](./change-requests/CR-ESA-01.md). For a new sector or industry asset, follow the [specialized-asset authoring playbook](./BUILD-A-SPECIALIZED-ASSET.md). The full governance guide remains in development; use the approved change request and existing repository controls for governance decisions until that guide is complete.
 
 ### Repository checks
 
