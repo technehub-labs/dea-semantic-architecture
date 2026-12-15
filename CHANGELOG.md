@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-### CR-ESA-01 Phase 4 — Pattern library and specialized-asset playbook
+### CR-ESA-01 Phase 4 — Pattern library, specialized-asset playbook and governance
 
 #### Added
 - Five initial ESA architectural guidance patterns covering semantic-layer architecture, vocabulary lifecycle governance, concept-graph edge discipline, semantic interoperability/crosswalks, and federated knowledge-graph architecture.
@@ -10,9 +10,10 @@
 - Each pattern includes intent, context, forces, structural rules or components, application procedure, worked example, consequences, anti-patterns, review questions and OpenDEA cross-references.
 - A full specialized-asset authoring playbook covering scope, authority, ESA/ECF grounding, layer and pattern selection, vocabulary and graph contracts, reuse and mapping, package structure, evidence, review gates, registry considerations and lifecycle maintenance.
 - An illustrative telecom-operator example explicitly distinguished from approved sector implementation under CR-ESA-02 and paired CR-EO-02.
+- A full ESA governance guide covering decision rights, change classification, CR/PR controls, lifecycle, semantic versioning, evidence, cross-federation coordination, pattern governance, exceptions and validation boundaries.
 
-#### Remaining
-- Full ESA governance guide.
+#### Phase status
+- Phase 4 documentation deliverables are complete. Sector implementation, maturity assessment and additional sector work remain governed by their respective CR phases.
 
 ### Phase 2 proposal (CR-ESA-02) — Telecom-Operator Enterprise Semantic Architecture
 
@@ -50,6 +51,6 @@
 
 - Phase 2: First sector pair (telecom operator — paired with CR-EO-02).
 - Phase 3: Cloud service provider sector (paired with CR-EO-03).
-- Phase 4: Five initial pattern bodies and index plus the specialized-asset playbook are delivered; the full GOVERNANCE.md guide remains pending.
+- Phase 4: Five initial pattern bodies and index, the specialized-asset playbook and full GOVERNANCE.md guide are delivered.
 - Phase 5: ESA Maturity Assessment (cross-repo PR on `Assessment-Models/dea-catalog-assessment-tools`).
 - Phase 6: Additional sectors (banking, healthcare, government).
