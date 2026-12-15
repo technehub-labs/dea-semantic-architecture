@@ -105,7 +105,7 @@ Every Phase 2.x PR for the telecom-operator sector MUST satisfy four explicit, v
 
 | # | Condition | What it produces (visible artifact) | Why |
 |---|---|---|---|
-| **PR-1** | **Visible deliverable.** Each PR ships a checked-in artifact (file, manifest, registry entry, diagram) — not merely a doc or plan. | The diff for the PR is the deliverable; reading the diff shows the split in action. | Splits that live only in docs drift. The artifact is the proof. |
+| **PR-1** | **Visible deliverable.** Each PR ships a governed, reviewable artifact. For Phase 2.1, the sector README and declaration tenet are the formal declaration artifacts; later phases add semantic-layer or ontology records, mappings and manifests as specified. | The diff for the PR is the deliverable; reading the diff shows the split in action. | Splits that live only in docs drift. The artifact is the proof. |
 | **PR-2** | **Visible evolution path.** Each PR's `CHANGELOG.md` entry in `sectors/telecom-operator/` shows the prior state → new state delta in tabular form, naming every vocabulary / taxonomy / thesaurus / KG assertion / edge-kind rule that changed. | A row per PR with columns `what`, `where` (ECF cell / tenet / edge kind / vocabulary), `area` (business / technology-reusable / technology-type / technology-domain), `why`, `impact on reusable subset` (none / added / reclassified / deprecated). | Evolution cannot be managed if it is not visible. The table makes the split auditable. |
 | **PR-3** | **Visible split.** The PR diff must demonstrate the area + reusability classification for every new artifact: the frontmatter / metadata block on every semantic-layer file declaring the area + reusability; the directory placement under `vocab/{business,technology/{reusable,type,domain}}/`, `taxonomy/{...}/`, `thesaurus/{...}/`, `kg/{...}/`. | One PR cannot add a business-area vocabulary that *also* declares itself technology-reusable — the split is enforced by the directory + the frontmatter, not by convention. | Conflation across the split is the failure mode the directive targets; making it visible prevents it. |
 | **PR-4** | **Visible evolution path before content lands.** Phase 2.1 (sector README + sector declaration tenet) explicitly shows the evolution path of the sector: the order in which subsequent phases add content, the reusability-subset boundary that gates Phase 2.3b, the cross-sector candidate list. Phase 2.2 (tenet extensions) explicitly shows the evolution path of each tenet extension: which base axiom it extends, which ECF cells it populates, what triggers a reclassification. | A reader of `sectors/telecom-operator/README.md` + `tenets/` files can answer "what changes next, and why" without reading the CR doc. | Evolution managed visibly is evolution managed. The CR is a planning artifact; the sector folder is the running record. |
@@ -117,9 +117,9 @@ Each PR's description MUST include:
 ```
 ## PR-gate checklist (CR-ESA-02 / CR-EO-02 Phasing rule)
 
-- [ ] PR-1 — Visible deliverable: list every new file under `sectors/telecom-operator/...` with a one-line summary
+- [ ] PR-1 — Visible deliverable: list every new governed artifact under `sectors/telecom-operator/...` with a one-line summary; Phase 2.1 declaration documents qualify as the formal artifacts
 - [ ] PR-2 — Visible evolution path: include a CHANGELOG.md delta table (what / where / area / why / impact on reusable subset)
-- [ ] PR-3 — Visible split: confirm every new artifact has its area + reusability classification declared in frontmatter / directory placement
+- [ ] PR-3 — Visible split: confirm the Phase 2.1 declaration records the classification; from Phase 2.3 onward confirm each semantic artifact has classification in metadata / directory placement
 - [ ] PR-4 — Visible evolution path before content lands: confirm the previous phase's evolution-path declaration is updated by this PR (cite the file + line)
 - [ ] Cross-pillar coherence: confirm any vocabulary / taxonomy / thesaurus that references an EO axiom declares the cross-reference (so the EO-02 paired PR can pick it up)
 ```
@@ -163,7 +163,7 @@ CR-ESA-02 and CR-EO-02 are delivered as paired, phase-aligned changes. A phase m
 
 ## Shared decision register
 
-The following numbered decisions replace the informal and currently undefined Pick 1–4 references. The register is authoritative for both CRs. A decision is not considered selected merely because options or a recommendation are documented here. Unless marked baseline, it remains open until explicitly approved in the paired CR review.
+The following numbered decisions replace the informal and undefined numbered-pick references in the original drafts. The register is authoritative for both CRs. A decision is not considered selected merely because options or a recommendation are documented here. Unless marked baseline, it remains open until explicitly approved in the paired CR review.
 
 | ID | Decision | Options / decision criteria | Decision gate | Status |
 |---|---|---|---|---|
