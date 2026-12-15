@@ -14,7 +14,7 @@
 
 ## Primary objective
 
-Deliver the first sector-specific **Enterprise Semantic Architecture asset** under [`technehub-labs/dea-semantic-architecture`](https://github.com/technehub-labs/dea-semantic-architecture) — for the **telecom operator** sector — with a structural separation between the **business-area** and the **technology-area** of the sector, and within the technology-area an explicit subset of **natively-reusable big topics** that are referenced (not redefined) from the EO shared primitives (CR-EO-02's `reusable/` subset).
+Deliver the first sector-specific **Enterprise Semantic Architecture asset** under [`technehub-labs/dea-semantic-architecture`](https://github.com/technehub-labs/dea-semantic-architecture) — for the **telecom operator** sector — with a structural separation between the **business-area** and the **technology-area** of the sector, and within the technology-area an explicit subset of **natively-reusable big topics** that are referenced (not redefined) from the EO-owned shared primitives at the location selected under D-06 (CR-EO-02's `reusable/` subset).
 
 The deliverable establishes the pattern every future sector semantic-asset follows; the telecom choice is the proving ground for the area + reusability split on the semantic-architecture side.
 
@@ -46,7 +46,7 @@ The semantic-layer stack (vocabulary → taxonomy → thesaurus → ontology →
 
 ### Axis 2 — reusability (within technology-area only)
 
-The reusable big-topic vocabularies / taxonomies are referenced (not redefined) from the EO shared primitives in `eo-shared-technology-primitives` (sibling repo, per shared decision D-06 in CR-ESA-02 / CR-EO-02). The technology-type vocabularies are sector-internal (reused across operators but not promoted cross-sector). The domain-specific vocabularies are operator-private extensions.
+The reusable big-topic vocabularies / taxonomies are referenced (not redefined) from the EO-owned shared primitives at the location selected under D-06. The technology-type vocabularies are sector-internal (reused across operators but not promoted cross-sector). The domain-specific vocabularies are operator-private extensions.
 
 | Subset | ESA-side role | EO-side parallel |
 |---|---|---|
@@ -77,15 +77,13 @@ The reusable big-topic vocabularies / taxonomies are referenced (not redefined) 
 
 ## Boundaries with sibling CRs
 
-## Boundaries with sibling CRs
-
 | Concern | Owner | Cross-ref |
 |---|---|---|
 | Telecom semantic-layer architecture (this CR) | ESA-02 | EO-02 axioms implement ESA-02 semantic-layer architecture |
 | Telecom formal OWL/RDF axioms + area + reusability split | EO-02 | ESA-02 semantic-layer architecture references EO-02 area split |
 | Sector upper-ontology choice + reasoning profile | EO-02 | ESA-02 vocabulary governance respects EO-02 profile |
 | Sector lifecycle policy (semver + mapping-to-replacement) | EO-02 | ESA-02 vocabulary lifecycle policy aligns with EO-02 ontology lifecycle |
-| Cross-sector reusable technology primitives | EO-02 (extracted to `eo-shared-technology-primitives` or EO `axioms/reusable/` per D-06) | ESA-02 vocabularies / taxonomies / thesauri reference the shared primitives |
+| Cross-sector reusable technology primitives | EO-02 (at the location selected under D-06) | ESA-02 vocabularies / taxonomies / thesauri reference the shared primitives |
 | Cross-ontology mappings (TMForum SID, 3GPP, GSMA, …) | EO-02 | ESA-02 `kg/` instances reference the EO-02 mappings |
 | Registry entry for telecom sector | EO-02 + ESA-02 (paired) | Both register through AR (CR-AR-01) |
 | Phase 4 promotion of `dea-catalog-ontologies` (fintech + healthcare) | CR-EO-04 / CR-ESA-04 | Telecom patterns inform promotion mechanics |
@@ -99,7 +97,7 @@ The reusable big-topic vocabularies / taxonomies are referenced (not redefined) 
 5. **Vocabulary governance per Axiom 2.** Every vocabulary declares its lifecycle policy (proposed → candidate → active → legacy → deprecated → retired), owner, deprecation path.
 6. **Methodical + incremental.** Per the 2026-08-27 directive. Each phase lands in a single PR with full scorecard + verification; no big-bang rollouts.
 7. **No content outside the telecom sector.** This CR ships telecom content only. Cloud-service-provider and other sectors are deferred to CR-EO-03+.
-8. **Land-as-authored.** This CR doc ships verbatim into `change-requests/CR-ESA-02.md`. Sector content lands in paired ESA/EO sector folders; both go through a phase-pick review before any Phase 2.x PR is opened.
+8. **Land-as-authored.** This CR doc ships verbatim into `change-requests/CR-ESA-02.md`. Sector content lands in paired ESA/EO sector folders; both follow the shared decision register and paired phase-gate review before any Phase 2.x PR is opened.
 
 ## Phasing rule (per the 2026-08-27 directive)
 
@@ -150,8 +148,8 @@ CR-ESA-02 and CR-EO-02 are delivered as paired, phase-aligned changes. A phase m
 | **2.1** | Sector declaration and evolution path | sectors/telecom-operator/README.md; tenets/01-sector-declaration.md; sector CHANGELOG.md | sectors/telecom-operator/README.md; tenets/01-sector-declaration.md; sector CHANGELOG.md |
 | **2.2** | Sector commitments and foundational declarations | Extensions to the three ESA tenets, with ECF derivations and area/reusability implications | Extensions to the three EO tenets, with ECF derivations; upper-ontology and reasoning-profile decisions recorded here |
 | **2.3a** | Business-area semantic foundation | Business vocabularies, taxonomy, thesaurus and KG assertions | Business-area ontology axioms |
-| **2.3b** | Natively reusable technology topics | ESA semantic-layer assets that reference, never copy, the approved shared primitives | Reusable technology ontology axioms and their shared-primitive import/reference contract |
-| **2.3c** | Telecom technology-type topics | Telecom-sector reusable vocabularies and semantic-layer assets | Telecom technology-type ontology axioms |
+| **2.3b** | Natively reusable technology topics | ESA semantic-layer assets that reference, never copy, the shared primitives selected under D-06 | Reusable technology ontology axioms and their shared-primitive import/reference contract |
+| **2.3c** | Telecom technology-type topics | Telecom-specific/type vocabularies and semantic-layer assets | Telecom technology-type ontology axioms |
 | **2.3d** | Operator/domain-specific extension boundary | Domain-specific namespace and README stubs only; operator content remains out of scope | Domain-specific namespace and README stubs only; operator content remains out of scope |
 | **2.4** | Cross-model relationships and interoperability | Concept-graph edge-kind inventory, directionality and cardinality rules | External ontology mappings, alignment assertions and mapping provenance |
 | **2.5** | Lifecycle and compatibility governance | Vocabulary lifecycle declarations, ownership and deprecation/replacement paths | Ontology lifecycle, versioning and compatibility declarations |
@@ -206,7 +204,7 @@ This proposal PR ships ONLY:
 1. **Over-decomposition of the reusable subset.** Risk: the natively-reusable set becomes so large it is no longer "minimal at first." Mitigation: hard cap of 5–8 topics for Phase 2.3b; selection criteria must clear "used in at least one other sector candidate" bar or be on a documented cross-sector roadmap (mirrored from CR-EO-02).
 2. **Concept-graph cardinality drift.** Risk: the edge-kind inventory declared in Phase 2.4 diverges from how operators actually model their telecom-domain concepts. Mitigation: edge-kind inventory cites the same ECF cells as Axiom 3; cross-checked with TMForum SID concept-graph conventions.
 3. **Reusable-reference vs redefinition.** Risk: sector semantic assets redefine vocabularies that should have referenced EO shared primitives. Mitigation: explicit Constraint 3; CI lint that flags vocabularies whose labels match EO primitive labels without a reference declaration.
-4. **Cross-sector vocabulary scope creep.** Risk: TMForum SID, GSMA, ONF, 3GPP, MEF, ETSI ZSM, ODA — too many vocabularies to reference in one cycle. Mitigation: Phase 2.3b references the three D-07 approved mapping-target selections only; additional references ship in Phase 7+ per sector.
+4. **Cross-sector vocabulary scope creep.** Risk: TMForum SID, GSMA, ONF, 3GPP, MEF, ETSI ZSM, ODA — too many vocabularies to reference in one cycle. Mitigation: Phase 2.3b references the D-07 approved mapping-target selections only; additional references ship in a separately approved later sector phase.
 5. **Drift from EO side.** Risk: ESA-02 area + reusability split diverges from EO-02 area + reusability split. Mitigation: paired CRs with shared decision D-01 (area + reusability classification scheme); the two sectors mirror each other.
 6. **Empty Phase 2.1 perception.** Risk: Phase 2.1 (sector README + sector declaration tenet) looks trivial. Mitigation: the sector README carries the area + reusability classification framework, which is the structural foundation — every subsequent semantic-layer file inherits from it.
 
