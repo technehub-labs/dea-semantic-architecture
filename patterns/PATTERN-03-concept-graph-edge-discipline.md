@@ -19,8 +19,8 @@ The initial ESA edge-kind inventory is:
 
 | Edge kind | Meaning | Direction and constraint |
 |---|---|---|
-| `broader` | Source concept is broader in scope than the target concept | Directed; inverse of `narrower`; avoid cycles in a strict taxonomy |
-| `narrower` | Source concept is narrower in scope than the target concept | Directed; inverse of `broader`; avoid cycles in a strict taxonomy |
+| `broader` | Target concept is broader in scope than the source concept (the source is narrower) | Directed; inverse of `narrower`; avoid cycles in a strict taxonomy |
+| `narrower` | Target concept is narrower in scope than the source concept (the source is broader) | Directed; inverse of `broader`; avoid cycles in a strict taxonomy |
 | `related` | Concepts are associated without asserting hierarchy or equivalence | Symmetric for an undirected association unless a more specific relation is defined |
 | `equivalent` | Concepts are asserted to have equivalent meaning within a declared scope | Symmetric; transitivity must be justified by the equivalence policy |
 | `mapped-from` | Source concept is mapped from an identified external or prior concept | Directional provenance/mapping assertion; not equivalence by default |
